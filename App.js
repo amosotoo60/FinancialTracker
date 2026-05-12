@@ -5,6 +5,7 @@ import { StatusBar } from 'expo-status-bar';
 import { Ionicons } from '@expo/vector-icons';
 import { initDatabase } from './database';
 import { ThemeProvider, useTheme } from './theme';
+import ExportScreen from './screens/ExportScreen';
 
 // ── Screen imports ───────────────────────────────────────────────
 import DashboardScreen      from './screens/DashboardScreen';
@@ -15,6 +16,8 @@ import AnalyticsScreen      from './screens/AnalyticsScreen';
 import NetWorthScreen       from './screens/NetWorthScreen';
 import CSVImportScreen      from './screens/CSVImportScreen';
 import SettingsScreen       from './screens/SettingsScreen';
+import RecurringScreen from './screens/RecurringScreen';
+import NotificationsScreen from './screens/NotificationsScreen';
 
 const Tab = createBottomTabNavigator();
 
@@ -27,6 +30,9 @@ const SCREENS = [
   { name: 'NetWorth',     component: NetWorthScreen,       label: 'Net Worth', icon: 'trending-up',  title: 'Net Worth' },
   { name: 'Import',       component: CSVImportScreen,      label: 'Import',    icon: 'cloud-upload', title: 'Import CSV' },
   { name: 'Settings',     component: SettingsScreen,       label: 'Settings',  icon: 'settings' },
+  { name: 'Recurring', component: RecurringScreen, label: 'Recurring', icon: 'repeat', title: 'Recurring' },
+  { name: 'Export', component: ExportScreen, label: 'Export', icon: 'download', title: 'Export Data' },
+  { name: 'Alerts', component: NotificationsScreen, label: 'Alerts', icon: 'notifications', title: 'Budget Alerts' },
 ];
 
 function AppNavigator() {
